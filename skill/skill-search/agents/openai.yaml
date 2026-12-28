@@ -1,0 +1,6 @@
+interface:
+  display_name: "能力发现"
+  short_description: "发现可复用的技能、工具和方法，比较取舍"
+  default_prompt: "使用 $skill-search 根据当前任务的关键条件，查证候选并说明复用或引入的取舍。"
+policy:
+  allow_implicit_invocation: true

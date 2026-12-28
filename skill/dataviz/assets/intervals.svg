@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="416" viewBox="0 0 920 416" role="img" aria-labelledby="a b">
+<title id="a">读者推荐比例的点估计与不确定性</title>
+<desc id="b">模拟的两个独立简单随机样本。甲 52 人推荐，乙 48 人推荐，各抽样 100 人。点估计相差四个百分点。图右用差值的近似 95% 置信区间表示估计误差，区间从负 9.8 到正 17.8 个百分点，包含零。</desc>
+<style>text{font:16px "Source Han Sans SC","Microsoft YaHei",sans-serif;fill:#192f45}.head{font-size:22px;font-weight:700}.small{font-size:14px;fill:#44596b}.v{font-size:19px;fill:#00625e;font-weight:700}</style>
+<rect width="920" height="416" fill="#f7fafb"/>
+<path stroke="#b3c0c8" d="M460 30V345M34 350H886"/>
+<g transform="translate(38 60)">
+<text class="head">谁的推荐比例更高？</text><text y="34" class="small">模拟抽样 · 两组各 100 人</text>
+<path stroke="#c3cfd4" d="M60 78V199M215 78V199M370 78V199"/>
+<path stroke="#7d939f" d="M60 199H370"/>
+<text y="116">甲</text><text y="174">乙</text>
+<g fill="#00625e"><circle cx="246" cy="110" r="7"/><circle cx="184" cy="168" r="7"/></g>
+<text x="262" y="116" class="v">52%</text><text x="200" y="174" class="v">48%</text>
+<g text-anchor="middle"><text x="60" y="224">40%</text><text x="215" y="224">50%</text><text x="370" y="224">60%</text></g>
+<text y="268">样本中，甲高出 4 个百分点。</text>
+</g>
+<g transform="translate(493 60)">
+<text class="head">差距有多确定？</text><text y="34" class="small">甲减乙 · 差值的近似 95% 置信区间</text>
+<path d="M200 70V199" stroke="#485d70" stroke-dasharray="4 4"/><path stroke="#7d939f" d="M20 199H380"/>
+<path stroke="#00625e" stroke-width="3" d="M111.8 134H360.2M111.8 124v20M360.2 124v20"/>
+<circle fill="#00625e" cx="236" cy="134" r="7"/>
+<g text-anchor="middle"><text x="236" y="111" class="v">+4</text><text x="112" y="168">−9.8</text><text x="360" y="168">+17.8</text>
+<text x="20" y="224">−20</text><text x="200" y="224">0</text><text x="380" y="224">+20</text></g>
+<text y="268">区间含零，尚不能确定总体高低。</text></g>
+<text x="38" y="378" class="small">两组独立简单随机抽样。差值按未合并标准误的正态近似计算，右图单位为百分点。</text>
+<text x="38" y="400" class="small">差值区间约为 4 ± 1.96 × 100 × √(0.52 × 0.48 / 100 + 0.48 × 0.52 / 100)。</text>
+</svg>

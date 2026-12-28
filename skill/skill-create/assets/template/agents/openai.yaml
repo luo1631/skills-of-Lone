@@ -1,0 +1,6 @@
+interface:
+  display_name: "Template Skill"
+  short_description: "个人技能骨架模板，创建新技能时复制并替换 name 与 description"
+  default_prompt: "使用 $skill-name 参考模板结构快速搭建一个新技能骨架"
+policy:
+  allow_implicit_invocation: true

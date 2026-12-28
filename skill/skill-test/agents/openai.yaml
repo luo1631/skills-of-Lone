@@ -1,0 +1,6 @@
+interface:
+  display_name: "Skill 对照测试"
+  short_description: "比较有无技能的交付，核查退化和同题复测"
+  default_prompt: "使用 $skill-test 用同条件的任务和实际产物核对技能收益、退化和待复核项。"
+policy:
+  allow_implicit_invocation: true

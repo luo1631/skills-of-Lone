@@ -1,0 +1,6 @@
+interface:
+  display_name: "数据/模型可视化"
+  short_description: "设计数据与模型图形，核对读者结论、关系方向和跨视图的可比性"
+  default_prompt: "使用 $dataviz 围绕读者要判断的问题选择图形，检查可能的误读，并从最终图稿或交互追到真实依据。"
+policy:
+  allow_implicit_invocation: true

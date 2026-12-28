@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="492" viewBox="0 0 900 492" role="img" aria-labelledby="a b">
+<title id="a">查找余票时，结果出现在哪里？</title>
+<desc id="b">两侧均已输入周五夜场。左侧先看到场馆介绍，余票在屏幕以外。右侧直接显示两场余票和开场时间，介绍仍可展开。</desc>
+<style>text{font-family:"Source Han Sans SC","Microsoft YaHei",sans-serif;fill:#22201e;font-size:16px}.sub{font-size:14px;fill:#615a53}.label{font-size:20px;font-weight:700}.price{font-weight:600;fill:#9a351a}.h{font:700 28px "Noto Serif SC",serif;fill:#fff7de}</style>
+<defs>
+<g id="phone"><rect width="390" height="338" fill="#fffdf9" stroke="#ccc4b6"/><text x="22" y="38" class="label">山前剧场</text><text x="368" y="37" text-anchor="end" class="sub">查场次</text>
+<rect x="22" y="57" width="346" height="44" rx="5" stroke="#877b6b" fill="#fff"/><circle cx="45" cy="77" r="7" fill="none" stroke="#645b53" stroke-width="2"/><path stroke="#645b53" stroke-width="2" d="M50 82l7 7"/><text x="71" y="85">周五夜场</text><text x="336" y="85">×</text></g>
+</defs>
+<rect width="900" height="492" fill="#f2eee5"/>
+<g transform="translate(40 69)">
+<use href="#phone"/><text y="-21" class="label">先读介绍</text>
+<g transform="translate(22 122)"><rect width="346" height="190" fill="#662118"/><path fill="#c9532b" d="M249 0L94 190h220L290 0Z"/><path fill="#a13221" d="M311 0L205 190h141V0Z"/><circle cx="235" cy="148" r="17" fill="#fff7de"/><text class="h" x="24" y="57">今晚，</text><text class="h" x="24" y="96">灯为你亮起</text><text x="24" y="164" style="fill:#fff7de">剧场导览  ↗</text></g>
+<text y="375" class="sub">输入还在，必须继续向下找结果。</text></g>
+<g transform="translate(470 69)">
+<use href="#phone"/><text y="-21" class="label">先核对结果</text>
+<text x="23" y="136" class="price">找到 2 场</text><text x="369" y="136" text-anchor="end" class="sub">周五 · 5 月 8 日</text>
+<path stroke="#d6cec2" d="M22 152H368M22 205H368M22 258H368"/>
+<text x="22" y="186">19:00　山影</text><text x="368" y="186" text-anchor="end" class="price">余 6 张</text>
+<text x="22" y="239">21:30　穿过河岸的风</text><text x="368" y="239" text-anchor="end" class="price">余 12 张</text>
+<text x="22" y="299">剧场导览</text><text x="346" y="299">＋</text>
+<text y="375" class="sub">时间和余票同屏，仍可前往导览。</text></g>
+<text x="450" y="477" text-anchor="middle" class="sub">同一查票任务 · 模拟场次与余票 · 两个视口等大</text>
+</svg>

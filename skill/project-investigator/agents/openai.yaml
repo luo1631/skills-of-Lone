@@ -1,0 +1,6 @@
+interface:
+  display_name: "项目调查与重构"
+  short_description: "追踪实际调用与架构边界，按业务路径实施重构并验证迁移和回退"
+  default_prompt: "使用 $project-investigator 从实际入口追到消费者。按委托调查或实施重构，核对保留的行为、受影响的调用方及验证结果。"
+policy:
+  allow_implicit_invocation: true

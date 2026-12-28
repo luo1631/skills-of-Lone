@@ -1,0 +1,6 @@
+interface:
+  display_name: "本地桌面应用构建"
+  short_description: "贯通桌面任务、编辑状态、可靠保存、进程边界和真实运行包交付"
+  default_prompt: "使用 $desktop-builder 沿真实桌面入口跟踪作品、编辑会话和运行版本，验证本次承诺的操作与结果。"
+policy:
+  allow_implicit_invocation: true

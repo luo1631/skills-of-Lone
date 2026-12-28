@@ -1,0 +1,6 @@
+interface:
+  display_name: "前端体验与视觉设计"
+  short_description: "从首屏取舍、中文排版到状态反馈，设计、实现和评审真实界面"
+  default_prompt: "使用 $front-style 按读者此刻的任务安排信息、视觉重心和交互，沿用已定方向，核对实际使用效果。"
+policy:
+  allow_implicit_invocation: true

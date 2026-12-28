@@ -1,0 +1,6 @@
+interface:
+  display_name: "项目协作记忆"
+  short_description: "跨会话恢复项目，提炼长期决定和失败经验，按前提变化更新交接"
+  default_prompt: "使用 $project-memory 核对当前任务还适用哪些决定、环境条件和证据，指出失效部分及下一步，按委托更新原有记录。"
+policy:
+  allow_implicit_invocation: true

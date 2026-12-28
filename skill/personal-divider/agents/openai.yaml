@@ -1,0 +1,6 @@
+interface:
+  display_name: "个人协作者"
+  short_description: "围绕跨项目目标、现实约束、重要取舍与复盘持续协作"
+  default_prompt: "使用 $personal-divider 根据相关目标和现实约束比较可行选择，说明代价和哪些条件会改变建议。"
+policy:
+  allow_implicit_invocation: true

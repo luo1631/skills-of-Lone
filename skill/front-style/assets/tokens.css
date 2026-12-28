@@ -1,0 +1,112 @@
+/* front-style 可选旧预设：松石青。
+   仅在明确沿用此预设或维护现有消费者时读取/选用；新设计从内容和方向推导。
+   保留原变量和值以兼容既有引用，不意味着需要使用所有颜色、组件或动效。
+   半透明焦点环、状态色和弱化文字必须按真实背景重新核对可辨性/对比度。
+   本文件不代表五个核心偏好的唯一表达，也不是可访问性验收结果。 */
+:root {
+  /* 画布与表面（近白冷调） */
+  --fs-canvas: #fdfdfd;              /* 页面底色：近白冷调，清爽不刺眼 */
+  --fs-surface-soft: #f4f4f5;        /* 区块分隔带、极浅面板 */
+  --fs-surface-card: #ffffff;        /* 卡片/面板 */
+  --fs-surface-strong: #e7e8e6;      /* 选中态/强调带 */
+  --fs-surface-dark: #0b3b31;        /* 深色产品 chrome（代码窗/终端）：深绿黑 */
+  --fs-surface-dark-elevated: #10493b;
+  --fs-surface-dark-soft: #0e4236;   /* 深色内层代码块 */
+  --fs-tint: rgba(24, 24, 27, 0.04); /* 消息气泡/提示：微妙混合 */
+
+  /* 文本 */
+  --fs-ink: #18181b;                 /* 标题/主文本 */
+  --fs-body: #3f3f46;                /* 正文 */
+  --fs-body-strong: #27272a;
+  --fs-muted: #71717a;               /* 次要文本 */
+  --fs-muted-soft: #a1a1aa;          /* 低强调装饰；浅底普通文字对比度不足 */
+  --fs-on-primary: #ffffff;
+  --fs-on-dark: #e9f5f1;
+  --fs-on-dark-soft: #a3bdb5;
+
+  /* 边界 */
+  --fs-hairline: #e5e7eb;            /* 1px 分隔线/卡片边 */
+  --fs-hairline-soft: #f0f1f3;
+
+  /* 品牌与语义色 */
+  --fs-primary: #0f766e;             /* 旧预设品牌强调（松石青），用途由当前设计定义 */
+  --fs-primary-active: #115e59;
+  --fs-primary-disabled: #cdebe5;
+  --fs-info: #14b8a6;                /* 信息/运行中/选中提示 */
+  --fs-success: #16a34a;             /* 成功/完成/新增 */
+  --fs-warning: #d97706;             /* 警示/低优先提醒 */
+  --fs-error: #dc2626;               /* 错误/失败/删除 */
+
+  /* 字体 */
+  --fs-font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --fs-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* 字号（旧预设字号；层级可结合字号、字重、颜色和位置） */
+  --fs-text-display-xl: 56px;        /* hero 标题 */
+  --fs-text-display-lg: 40px;
+  --fs-text-display-md: 32px;
+  --fs-text-display-sm: 24px;
+  --fs-text-title-lg: 22px;
+  --fs-text-title-md: 18px;
+  --fs-text-body: 16px;              /* 正文/按钮 */
+  --fs-text-body-sm: 14px;
+  --fs-text-caption: 13px;
+  --fs-text-code: 14px;
+
+  /* 行高 */
+  --fs-leading-display: 1.1;
+  --fs-leading-title: 1.35;
+  --fs-leading-body: 1.6;            /* 舒适阅读 */
+  --fs-leading-code: 1.6;
+
+  /* 间距（4px 基准） */
+  --fs-space-1: 4px;
+  --fs-space-2: 8px;
+  --fs-space-3: 12px;
+  --fs-space-4: 16px;
+  --fs-space-5: 24px;
+  --fs-space-6: 32px;
+  --fs-space-7: 48px;
+  --fs-space-section: 96px;          /* 旧预设区块间距，按内容调整 */
+
+  /* 圆角 */
+  --fs-radius-sm: 6px;               /* 小按钮/下拉项 */
+  --fs-radius-md: 8px;               /* 标准按钮/输入框/标签页 */
+  --fs-radius-lg: 12px;              /* 卡片/面板 */
+  --fs-radius-xl: 16px;              /* 大容器/hero 插图 */
+  --fs-radius-pill: 9999px;          /* 徽章/图标按钮 */
+
+  /* 阴影（稀有；容器默认用 hairline） */
+  --fs-shadow-focus: 0 4px 12px rgba(20, 20, 19, 0.1);
+  --fs-shadow-pop: 0 1px 3px rgba(20, 20, 19, 0.08);
+
+  /* 焦点环 */
+  --fs-ring: rgba(15, 118, 110, 0.35); /* 主色 35% */
+
+  /* 背景氛围（克制：≤8% 透明度） */
+  --fs-glow-primary: rgba(15, 118, 110, 0.06);  /* 松石青光晕（hero/CTA） */
+  --fs-glow-info: rgba(20, 184, 166, 0.05);     /* 信息青光晕（深色面板内） */
+  --fs-hover-tint: rgba(15, 118, 110, 0.05);    /* 板块/卡片 hover 背景 */
+  --fs-inset-highlight: rgba(255, 255, 255, 0.25); /* 深色按钮顶部高光 */
+
+  /* 图标与光标氛围 */
+  --fs-icon-gradient: linear-gradient(135deg, #14b8a6 0%, #0f766e 55%, #115e59 100%); /* 装饰图标渐变 */
+  --fs-icon-tile: linear-gradient(160deg, rgba(20, 184, 166, 0.14) 0%, rgba(15, 118, 110, 0.05) 100%); /* 图标底板 */
+  --fs-cursor-glow: rgba(15, 118, 110, 0.12);   /* 光标跟随光晕（可见但不突兀） */
+  --fs-idle-delay: 3s;                           /* 无操作进入空闲态 */
+  --fs-duration-idle: 2400ms;                    /* 空闲呼吸周期 */
+  --fs-duration-icon-idle: 5s;                   /* 图标慢呼吸周期 */
+  --fs-duration-icon-spin: 8s;                   /* 图标内部旋转周期 */
+
+  /* 动效（灵动 v2：四档时长 + 编排） */
+  --fs-duration-micro: 100ms;          /* 微交互：按下/状态点 */
+  --fs-duration-fast: 140ms;           /* hover 反馈 */
+  --fs-duration-base: 220ms;           /* 组件过渡 */
+  --fs-duration-slow: 380ms;           /* 板块入场/展开：缓而顺滑 */
+  --fs-duration-ambient: 1600ms;       /* 背景氛围漂移参考（循环 8–12s） */
+  --fs-stagger: 70ms;                  /* 板块内组件错峰 */
+  --fs-stagger-min: 30ms;              /* 密集列表错峰 */
+  --fs-ease-out: cubic-bezier(0.22, 1, 0.36, 1);      /* 入场：快起缓停 */
+  --fs-ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);   /* 状态往返 */
+  --fs-ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);/* 轻弹（谨慎使用） */
+}

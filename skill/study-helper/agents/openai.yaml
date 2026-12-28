@@ -1,0 +1,6 @@
+interface:
+  display_name: "学习协作者"
+  short_description: "从任何领域的疑问出发，讲清来由、过程和去向，随理解调整帮助"
+  default_prompt: "使用 $study-helper 从当前理解断点出发，按需讲解、提示或反馈，让我能独立接续。"
+policy:
+  allow_implicit_invocation: true

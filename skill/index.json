@@ -1,0 +1,415 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-28T17:31:55.665752+00:00",
+  "skills_root": "./",
+  "skills": [
+    {
+      "name": "3d-builder",
+      "description": "构建、精修或验收可交付的 3D 模型与场景资产。按尺寸、参考或现有母版选择参数化建模、重建或绑定修复，在网页、引擎或制造端验证比例、连接和动作。",
+      "path": "./3d-builder",
+      "license": "MIT",
+      "compatibility": null,
+      "metadata": {},
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": true,
+      "has_evals": false,
+      "skill_md_lines": 34,
+      "checksum": "cd2b5aab24925506df5bf9a85760a94c68b64a38460e659d23d0fd8dbd36ec78",
+      "content_digest": "7eb6b0ed0eac066f1ac214ad1d93fce13706fc185d14039e98de710c5ff4204d",
+      "runtime_digest": "7eb6b0ed0eac066f1ac214ad1d93fce13706fc185d14039e98de710c5ff4204d",
+      "enabled": true,
+      "scope": [
+        "default"
+      ],
+      "added_at": "",
+      "updated_at": "",
+      "notes": ""
+    },
+    {
+      "name": "agent-built",
+      "description": "研究、设计或修复由模型决策的 Agent 系统。涉及工具调用、上下文与记忆、多智能体编排、审批、恢复、取消和评测，也适合比较这些机制与框架。",
+      "path": "./agent-built",
+      "license": null,
+      "compatibility": null,
+      "metadata": {
+        "short-description": "研究 Agent 机制与架构，构建可验证的 Agent 系统"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": false,
+      "has_evals": false,
+      "skill_md_lines": 38,
+      "checksum": "4bc8cdb2a9c4e0b6e74e13fe702bdf865f98fbc1d0abe3242555dab7e58168a1",
+      "content_digest": "cb14744a7c1e6060b04ca882c401bae81743a1c698514f0525493982b39b613f",
+      "runtime_digest": "cb14744a7c1e6060b04ca882c401bae81743a1c698514f0525493982b39b613f",
+      "enabled": true,
+      "scope": [
+        "default"
+      ],
+      "added_at": "",
+      "updated_at": "",
+      "notes": ""
+    },
+    {
+      "name": "art-direction",
+      "description": "创作、改写或评审文学、品牌、系列视觉与交互作品的艺术方向。处理叙事视角、情绪、封面、视觉识别、场景和跨媒介表达。",
+      "path": "./art-direction",
+      "license": null,
+      "compatibility": null,
+      "metadata": {},
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "has_evals": false,
+      "skill_md_lines": 23,
+      "checksum": "6b42462a90b41c9f606ecd74bd4a3111c4ca7c09254d22b190ea070b7cbb494e",
+      "content_digest": "a58357528593df6cc1c87a438ea2d92491c8ff93afc4517e05dd6d74f2b0d0dd",
+      "runtime_digest": "a58357528593df6cc1c87a438ea2d92491c8ff93afc4517e05dd6d74f2b0d0dd",
+      "enabled": true,
+      "scope": [
+        "default"
+      ],
+      "added_at": "",
+      "updated_at": "",
+      "notes": ""
+    },
+    {
+      "name": "dataviz",
+      "description": "设计、实现或评审数据图表、仪表盘、拓扑与机制示意。处理指标趋势、分布、模型结构、张量和空间数据，排查误导性比较、选择联动与导出失真。",
+      "path": "./dataviz",
+      "license": null,
+      "compatibility": null,
+      "metadata": {},
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "has_evals": false,
+      "skill_md_lines": 35,
+      "checksum": "ce06b1d5074aeb7775c5a30f85c87c6b2b31160188c11dc36e44ace5f0c3234f",
+      "content_digest": "b72f2a722c8456b5a50178b7c10fd210cf1cb0f8a5c0181fd53fd2ed55938224",
+      "runtime_digest": "b72f2a722c8456b5a50178b7c10fd210cf1cb0f8a5c0181fd53fd2ed55938224",
+      "enabled": true,
+      "scope": [
+        "default"
+      ],
+      "added_at": "",
+      "updated_at": "",
+      "notes": ""
+    },
+    {
+      "name": "desktop-builder",
+      "description": "构建和排查桌面应用的作品打开、编辑、保存、重开与安装包行为。涉及原生输入、会话和进程边界、数据恢复及交付验证，尤其适合 Electron。",
+      "path": "./desktop-builder",
+      "license": null,
+      "compatibility": null,
+      "metadata": {},
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": false,
+      "has_evals": false,
+      "skill_md_lines": 32,
+      "checksum": "77398deabf3c0b660d715dc5def3fcf6dc178db2ef077ea41164d42fa69e2216",
+      "content_digest": "27aa569c61b575d0e7854d9e00fa5a414865468971a5a70a6073db7ba98ebca3",
+      "runtime_digest": "27aa569c61b575d0e7854d9e00fa5a414865468971a5a70a6073db7ba98ebca3",
+      "enabled": true,
+      "scope": [
+        "default"
+      ],
+      "added_at": "",
+      "updated_at": "",
+      "notes": ""
+    },
+    {
+      "name": "front-style",
+      "description": "设计、实现或评审网页与桌面 Web UI 的信息层级、视觉和交互。处理从零设计、定稿落地、响应式布局、组件反馈、动效，以及 3D 网页的导航与操作。",
+      "path": "./front-style",
+      "license": null,
+      "compatibility": null,
+      "metadata": {},
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "has_evals": false,
+      "skill_md_lines": 31,
+      "checksum": "c999fe4dfc601dcc01f76b19b362b24e16a43dd7bc90c6ec0d0a03df3653ddab",
+      "content_digest": "ca8523bc6085a99e50be7e4691be54cccbabdb03eb42bb96ffa20f8bec477f58",
+      "runtime_digest": "ca8523bc6085a99e50be7e4691be54cccbabdb03eb42bb96ffa20f8bec477f58",
+      "enabled": true,
+      "scope": [
+        "default"
+      ],
+      "added_at": "",
+      "updated_at": "",
+      "notes": ""
+    },
+    {
+      "name": "fuck-code",
+      "description": "体检代码健康与膨胀，分析大项目架构、返工和隐性耦合，指导持续重构与复评。区分紧急故障和长期治理。可单查测试漏报、误拦、文档过期，或将 SHIT.md 压缩为项目指导规则。",
+      "path": "./fuck-code",
+      "license": null,
+      "compatibility": null,
+      "metadata": {},
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": true,
+      "has_evals": false,
+      "skill_md_lines": 78,
+      "checksum": "06ad65b94ed10812c26edda61ab9bf4ae74a61130bb0e020e920e149f53b1d6a",
+      "content_digest": "e6abdcdc93380b1770a43d7f24d466208d430b2be28d3cdd5112c1395b5191d5",
+      "runtime_digest": "e6abdcdc93380b1770a43d7f24d466208d430b2be28d3cdd5112c1395b5191d5",
+      "enabled": true,
+      "scope": [
+        "default"
+      ],
+      "added_at": "",
+      "updated_at": "",
+      "notes": ""
+    },
+    {
+      "name": "personal-divider",
+      "description": "权衡跨项目或个人目标、排期与现实约束，复盘重要决定。也用于查看、更正或移除这些决定依赖的长期个人背景。",
+      "path": "./personal-divider",
+      "license": null,
+      "compatibility": null,
+      "metadata": {
+        "short-description": "围绕个人目标、现实约束与重要取舍持续协作"
+      },
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": true,
+      "has_evals": false,
+      "skill_md_lines": 24,
+      "checksum": "f96ab4b4e153a36bdeac4f29622317cb8c43f69a8f67b60a75b6793b3f9bd3d0",
+      "content_digest": "422e2ea4b986a84fec6f4b1625f5197cab9ba2178a0a52f48e54e209a34ec98a",
+      "runtime_digest": "422e2ea4b986a84fec6f4b1625f5197cab9ba2178a0a52f48e54e209a34ec98a",
+      "enabled": true,
+      "scope": [
+        "default"
+      ],
+      "added_at": "",
+      "updated_at": "",
+      "notes": ""
+    },
+    {
+      "name": "project-investigator",
+      "description": "调查已有代码库，追踪生效分支与下游影响，评审架构。也用于实施大项目的跨模块重构，安排迁移、验证中间状态和回退，接续未完成的切换。",
+      "path": "./project-investigator",
+      "license": null,
+      "compatibility": null,
+      "metadata": {},
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": false,
+      "has_evals": false,
+      "skill_md_lines": 26,
+      "checksum": "02292a6f0f997dfc1b59b9d3d62d5438abbd6dbc7410144fb28482f2cc519ba4",
+      "content_digest": "8e0dde3e68e8739f9b2931146f20eca8e7fe5e67f3eacaea70f5462ac5c28e6c",
+      "runtime_digest": "8e0dde3e68e8739f9b2931146f20eca8e7fe5e67f3eacaea70f5462ac5c28e6c",
+      "enabled": true,
+      "scope": [
+        "default"
+      ],
+      "added_at": "",
+      "updated_at": "",
+      "notes": ""
+    },
+    {
+      "name": "project-memory",
+      "description": "恢复项目上下文，提炼和更新长期项目记忆。跨会话接手、环境切换或决定变更时，核对哪些约束、测试结论和失败经验仍适用，修正过期交接。",
+      "path": "./project-memory",
+      "license": null,
+      "compatibility": null,
+      "metadata": {},
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": false,
+      "has_evals": false,
+      "skill_md_lines": 26,
+      "checksum": "ec8543f961139c7723892131e7a8a7b4a0d891989a32244b3ef1afa4a98b22c0",
+      "content_digest": "aa5e1479a0ff3da5796466c0497ceebbd6338916840d1cf11affbd9a43d5ac7d",
+      "runtime_digest": "aa5e1479a0ff3da5796466c0497ceebbd6338916840d1cf11affbd9a43d5ac7d",
+      "enabled": true,
+      "scope": [
+        "default"
+      ],
+      "added_at": "",
+      "updated_at": "",
+      "notes": ""
+    },
+    {
+      "name": "project-workbench",
+      "description": "为长期项目设计、创建或改进人和 AI 共用的协作工作台。按项目特点展示全貌与变化，传递人的决定，支持 AI 接手、自查和反馈。也用于解决工作台记录膨胀、过期信息误导和提醒失效，涵盖非软件项目。",
+      "path": "./project-workbench",
+      "license": null,
+      "compatibility": null,
+      "metadata": {
+        "short-description": "从真实任务出发创建项目工作台，减少反复交代和逐项审查"
+      },
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": false,
+      "has_evals": false,
+      "skill_md_lines": 42,
+      "checksum": "56f659765eb33a13802c3c4553e26a0ffe04ceb5e6ca5268db3f6d4716b9360c",
+      "content_digest": "8ee80ef5dce8e99e43cbab1d534f9906999c458641556ccf501a029a5e18f4ba",
+      "runtime_digest": "8ee80ef5dce8e99e43cbab1d534f9906999c458641556ccf501a029a5e18f4ba",
+      "enabled": true,
+      "scope": [
+        "default"
+      ],
+      "added_at": "",
+      "updated_at": "",
+      "notes": ""
+    },
+    {
+      "name": "skill-create",
+      "description": "创建、评审或改进 Agent Skill，修正漏触发、误触发和技能间的职责重叠。设计 SKILL.md、适配提示、资源和反例，提炼可复用的方法与反馈。",
+      "path": "./skill-create",
+      "license": null,
+      "compatibility": null,
+      "metadata": {
+        "short-description": "技能设计、内容改进与触发诊断"
+      },
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": true,
+      "has_evals": false,
+      "skill_md_lines": 24,
+      "checksum": "e4073e1225b844038d43b0110e120fba3a1f4b53ef0063a493eb1220ef5d96f7",
+      "content_digest": "c0277be0c36603d14ddd3b56f5cd7ed4d2c36ea26ed97fcf3eaaf661045e8d8b",
+      "runtime_digest": "c0277be0c36603d14ddd3b56f5cd7ed4d2c36ea26ed97fcf3eaaf661045e8d8b",
+      "enabled": true,
+      "scope": [
+        "default"
+      ],
+      "added_at": "",
+      "updated_at": "",
+      "notes": ""
+    },
+    {
+      "name": "skill-manage",
+      "description": "管理技能安装、版本与发布，启动或续跑指定执行器的评测和评分。查源码与运行版漂移，处理引入、打包、移除恢复、审查轨迹、发布回执和历史清理。",
+      "path": "./skill-manage",
+      "license": null,
+      "compatibility": null,
+      "metadata": {
+        "short-description": "技能版本、同步与可恢复的资产管理"
+      },
+      "has_scripts": false,
+      "has_references": true,
+      "has_assets": false,
+      "has_evals": false,
+      "skill_md_lines": 20,
+      "checksum": "77abfcbd698e3f1f2385d91bcd4c41139d05f6570d549885167c2a4935575b1c",
+      "content_digest": "f2589803b512ed0cb4810fc40a6cb073811e0d75fa50fb9671bd664502128f01",
+      "runtime_digest": "f2589803b512ed0cb4810fc40a6cb073811e0d75fa50fb9671bd664502128f01",
+      "enabled": true,
+      "scope": [
+        "default"
+      ],
+      "added_at": "",
+      "updated_at": "",
+      "notes": ""
+    },
+    {
+      "name": "skill-search",
+      "description": "为未定方案寻找和比较技能、工具或社区实现。按任务缺口查本地与上游能力，判断能否复用、是否值得引入，给出选型依据。已选工具的参数查询沿原任务处理。",
+      "path": "./skill-search",
+      "license": "MIT",
+      "compatibility": null,
+      "metadata": {
+        "short-description": "按任务缺口比较可复用的技能、工具和方法"
+      },
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": false,
+      "has_evals": false,
+      "skill_md_lines": 15,
+      "checksum": "b5d8f46b8eae2acbcb11da7e58fe890155d72799075be1eeead20b7ca01f2038",
+      "content_digest": "1b9bec7e66523068b6cd813deea6e35bb793e102a8256506eba1ed5a21cbf462",
+      "runtime_digest": "1b9bec7e66523068b6cd813deea6e35bb793e102a8256506eba1ed5a21cbf462",
+      "enabled": true,
+      "scope": [
+        "default"
+      ],
+      "added_at": "",
+      "updated_at": "",
+      "notes": ""
+    },
+    {
+      "name": "skill-test",
+      "description": "比较有无 Skill 的交付差异，查盲评证据、收益与退化，按原条件复测。支持从技能目录接入单题或 A–E 题组，区分技能改动与输入、裁判变化的影响。",
+      "path": "./skill-test",
+      "license": null,
+      "compatibility": null,
+      "metadata": {},
+      "has_scripts": false,
+      "has_references": false,
+      "has_assets": false,
+      "has_evals": true,
+      "skill_md_lines": 39,
+      "checksum": "a517c6dde44929beaae13f93b8e9d26583d2234b29f859e67b035ccf7bc341a8",
+      "content_digest": "167dad98e9e79ecef9862bc3d7e2c430c6b550c4eebcf28b7e424c8419034674",
+      "runtime_digest": "167dad98e9e79ecef9862bc3d7e2c430c6b550c4eebcf28b7e424c8419034674",
+      "enabled": true,
+      "scope": [
+        "default"
+      ],
+      "added_at": "",
+      "updated_at": "",
+      "notes": ""
+    },
+    {
+      "name": "study-helper",
+      "description": "围绕学习疑问讲解原理、推导或材料，诊断误解并反馈练习。适合一次概念追问、迁移应用、学习规划或阶段回顾。排错请求以修复和验证为主。",
+      "path": "./study-helper",
+      "license": null,
+      "compatibility": null,
+      "metadata": {
+        "short-description": "从疑问出发，讲通来去，随理解推进"
+      },
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": true,
+      "has_evals": false,
+      "skill_md_lines": 27,
+      "checksum": "8205a29b835c8f1341c380f0381e47553730e7accb44689e04abcc1b689be637",
+      "content_digest": "2d8a784eef837a186ce48bc456d5810fad2701a5a880635cc279183a781c0b76",
+      "runtime_digest": "2d8a784eef837a186ce48bc456d5810fad2701a5a880635cc279183a781c0b76",
+      "enabled": true,
+      "scope": [
+        "default"
+      ],
+      "added_at": "",
+      "updated_at": "",
+      "notes": ""
+    },
+    {
+      "name": "workspace-maintainer",
+      "description": "整理工作区、合并重复文档、修正误导入口，核查缓存与历史的保留和恢复。也适合 Git 选择性提交及私有文件追踪审查。",
+      "path": "./workspace-maintainer",
+      "license": null,
+      "compatibility": null,
+      "metadata": {
+        "short-description": "保留证据的工作区整理、文档压缩与可恢复收尾"
+      },
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": false,
+      "has_evals": false,
+      "skill_md_lines": 29,
+      "checksum": "c949e75cfac7a77406c71ea33ced8532a1718d93f6cb9b8c1fc6ea147a47e2fc",
+      "content_digest": "c4e07abb198f0abfe7884702bc452654e0f16ffd9dd10f7d97e73486c47b4d2c",
+      "runtime_digest": "c4e07abb198f0abfe7884702bc452654e0f16ffd9dd10f7d97e73486c47b4d2c",
+      "enabled": true,
+      "scope": [
+        "default"
+      ],
+      "added_at": "",
+      "updated_at": "",
+      "notes": ""
+    }
+  ],
+  "count": 17
+}

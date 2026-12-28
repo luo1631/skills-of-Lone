@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="974" height="480" viewBox="0 0 974 480" role="img" aria-labelledby="a b">
+<title id="a">两期独立刊物的三种封面试排</title><desc id="b">第一期以切出画面的日轮和海浪表现潮声。第二期改为山谷，可延续起笔位置与跨边界的图形，或回到首期配色并将所有元素居中。</desc>
+<style>text{font:16px "Source Han Sans SC","Microsoft YaHei",sans-serif;fill:#21201d}.n{font:16px Georgia,serif}.h{font:900 42px "Noto Serif SC","STSong",serif;letter-spacing:4px}.w{fill:#f7efd7}.cap{font-size:17px;font-weight:600}</style>
+<defs>
+ <clipPath id="cover"><rect width="280" height="370"/></clipPath>
+ <g id="waves" fill="none" stroke="#163334" stroke-width="6">
+ <path id="wave" d="M-7 287Q30 218 108 259T292 252"/><use href="#wave" y="13"/><use href="#wave" y="26"/><use href="#wave" y="39"/><use href="#wave" y="52"/><use href="#wave" y="65"/><use href="#wave" y="78"/><use href="#wave" y="91"/><use href="#wave" y="104"/><use href="#wave" y="117"/>
+ </g>
+ <path id="hill" d="M-16 298L60 213 132 296 236 117 320 249V389H-16Z"/>
+</defs>
+<rect width="974" height="480" fill="#eae8e3"/>
+<g transform="translate(30 28)">
+<g clip-path="url(#cover)">
+<rect width="280" height="370" fill="#f4dfb8"/><circle cx="232" cy="253" r="128" fill="#e65727"/>
+<use href="#waves"/><path d="M21 52H259" stroke="#163334"/>
+<text x="22" y="38" letter-spacing="4">回声志</text><text x="258" y="38" class="n" text-anchor="end">No. 01</text>
+<text x="18" y="111" class="h">听潮</text><text x="22" y="143">海面以下的声音</text></g>
+<text class="cap" y="412">首期　听潮</text></g>
+<g transform="translate(347 28)">
+<g clip-path="url(#cover)">
+<rect width="280" height="370" fill="#23334c"/><use href="#hill" fill="#b9dca8"/>
+<use href="#hill" y="26" fill="#6fa589"/><use href="#hill" y="56" fill="#437f73"/><use href="#hill" y="86" fill="#154e50"/>
+<path d="M21 52H259" stroke="#f7efd7"/>
+<text x="22" y="38" letter-spacing="4" class="w">回声志</text><text x="258" y="38" class="n w" text-anchor="end">No. 02</text>
+<text x="18" y="111" class="h w">风过山谷</text><text x="22" y="143" class="w">峡谷中的回响</text></g>
+<text class="cap" y="412">续篇一　换色，保留构图关系</text></g>
+<g transform="translate(664 28)" text-anchor="middle">
+<rect width="280" height="370" fill="#f4dfb8"/>
+<text x="140" y="48" letter-spacing="4">回声志</text>
+<path d="M58 187l44-58 19 22 43-65 58 101Z" fill="#e65727"/>
+<text x="140" y="248" class="h">风过山谷</text><text x="140" y="280">峡谷中的回响</text>
+<text x="140" y="341" class="n">No. 02</text>
+<text class="cap" y="412" text-anchor="start">续篇二　同色，改用居中构图</text>
+</g></svg>

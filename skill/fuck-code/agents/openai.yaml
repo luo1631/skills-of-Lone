@@ -1,0 +1,6 @@
+interface:
+  display_name: "代码体检与架构治理"
+  short_description: "识别重复决策与隐性耦合，指导持续重构，把已验证经验提炼成项目规则"
+  default_prompt: "使用 $fuck-code 按委托范围评估或改进代码健康。区分紧急问题与架构治理，复评上次受阻的具体变更。维护 SHIT.md 时把适用规则置顶并清理已吸收的记录。"
+policy:
+  allow_implicit_invocation: true

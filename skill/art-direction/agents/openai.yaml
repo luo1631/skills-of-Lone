@@ -1,0 +1,6 @@
+interface:
+  display_name: "艺术方向与创作"
+  short_description: "创作与评审文字、系列视觉和交互氛围，在不同媒介延续作品的辨识度"
+  default_prompt: "使用 $art-direction 从作品和受众出发，把意图落实到可感知的选择，在本次用途与尺度下核验表达。"
+policy:
+  allow_implicit_invocation: true

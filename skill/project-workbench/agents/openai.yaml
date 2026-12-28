@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目协作工作台"
+  short_description: "按项目特点设计并创建人和 AI 共用的工作台，让决定、行动和证据相互印证"
+  default_prompt: "使用 $project-workbench 从这个项目的真实任务出发，设计并创建适合它的协作工作台，让我看懂全局、传达决定，让 AI 能接手、自查和报告重要变化。"

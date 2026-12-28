@@ -1,0 +1,25 @@
+{
+  "skill_name": "template",
+  "queries": [
+    {"id": 1, "query": "我要做一个新技能，帮我用模板把目录结构搭好，名字叫 pdf-summary", "should_trigger": true},
+    {"id": 2, "query": "写技能的时候有没有标准骨架可以参照？给我一份模板看看", "should_trigger": true},
+    {"id": 3, "query": "我想给 agent 加个新技能，先照你的模板建个空架子出来", "should_trigger": true},
+    {"id": 4, "query": "帮我把这个技能目录复制成模板结构，改一下 name 和 description", "should_trigger": true},
+    {"id": 5, "query": "新技能的目录应该怎么组织？scripts、references、assets 分别放什么", "should_trigger": true},
+    {"id": 6, "query": "用模板快速生成一个技能骨架，用途是解析日志", "should_trigger": true},
+    {"id": 7, "query": "Create a new skill from the template, name: log-parser", "should_trigger": true},
+    {"id": 8, "query": "给我看一下技能模板的 frontmatter 应该怎么写", "should_trigger": true},
+    {"id": 9, "query": "我要复制 template 目录做新技能，帮我改好占位内容", "should_trigger": true},
+    {"id": 10, "query": "新建技能之前我想先了解模板里的目录约定", "should_trigger": true},
+    {"id": 11, "query": "帮我优化一下现有技能 pdf-summary 的 description", "should_trigger": false},
+    {"id": 12, "query": "给我讲讲 agent skills 是什么", "should_trigger": false},
+    {"id": 13, "query": "帮我把这段代码改成 Python 风格", "should_trigger": false},
+    {"id": 14, "query": "我要从零设计一个技能，帮我写 SKILL.md 的内容", "should_trigger": false},
+    {"id": 15, "query": "这个技能跑评估没过，帮我改进一下", "should_trigger": false},
+    {"id": 16, "query": "给这个技能写测试用例", "should_trigger": false},
+    {"id": 17, "query": "按 skill-create 的流程帮我打磨这个技能", "should_trigger": false},
+    {"id": 18, "query": "帮我把技能目录打包成 .skill 文件", "should_trigger": false},
+    {"id": 19, "query": "skill-create 这个技能怎么用？", "should_trigger": false},
+    {"id": 20, "query": "帮我总结一下这个仓库的结构", "should_trigger": false}
+  ]
+}

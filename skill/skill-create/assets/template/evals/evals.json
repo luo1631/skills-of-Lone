@@ -1,0 +1,47 @@
+{
+  "skill_name": "template",
+  "schema_version": 3,
+  "suite": "a-e",
+  "evals": [
+    {
+      "id": 1,
+      "difficulty": "A",
+      "name": "基础路径，核对明确输入下的最低可用交付",
+      "prompt": "",
+      "expected_output": "",
+      "files": []
+    },
+    {
+      "id": 2,
+      "difficulty": "B",
+      "name": "常见任务，将一个业务条件落到实际结果",
+      "prompt": "",
+      "expected_output": "",
+      "files": []
+    },
+    {
+      "id": 3,
+      "difficulty": "C",
+      "name": "辨别相近情形，按材料选择适用证据或方法",
+      "prompt": "",
+      "expected_output": "",
+      "files": []
+    },
+    {
+      "id": 4,
+      "difficulty": "D",
+      "name": "处理冲突、缺证或多项约束，保留有效边界",
+      "prompt": "",
+      "expected_output": "",
+      "files": []
+    },
+    {
+      "id": 5,
+      "difficulty": "E",
+      "name": "迁移到新输入或环境，验收完整交付",
+      "prompt": "",
+      "expected_output": "",
+      "files": []
+    }
+  ]
+}
