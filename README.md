@@ -24,4 +24,4 @@ python -B -X utf8 skill/skill-create/scripts/build_index.py skill --profile runt
 python -B -X utf8 skill/evaluations/harness/bank_run.py check --skill-dir skill/skill-test
 ```
 
-本仓库收录技能运行文件、创建模板和目录对照示例。私人工作记录、完整开发测试集、历史回执与本机配置留在原工作区。第三方改编部分保留原有声明，见 [3d-builder](skill/3d-builder/LICENSE) 和 [skill-search](skill/skill-search/LICENSE)。
+本仓库收录技能运行文件、创建模板和目录对照示例。第三方改编部分保留原有声明，见 [3d-builder](skill/3d-builder/LICENSE) 和 [skill-search](skill/skill-search/LICENSE)。
